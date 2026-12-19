@@ -46,3 +46,7 @@ GPL-3.0-or-later; see [LICENSE](LICENSE).
 ![Anonymized Nagios status example](docs/images/nagios-status.png)
 
 *Illustration reconstructed from a hardware or live-monitoring screenshot for privacy; unrelated checks and identifying details were removed.*
+
+## Upstream references
+
+- [NetAlertX upstream project](https://github.com/netalertx/NetAlertX)
